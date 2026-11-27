@@ -1,0 +1,6 @@
+# Packaged from this directory with `pnpm pack`; only `files` in package.json ships.
+node_modules/
+*.tgz
+__pycache__/
+.DS_Store
+Thumbs.db
