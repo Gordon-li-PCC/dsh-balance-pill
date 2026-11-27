@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Balance pill",
+    "description": "Shows the signed-in account balance as a pill at the right end of a conversation's header. Opening it reveals balance, bonus, today's estimated spend and tokens, a two-level local usage log, and the official price table. Usage is folded from this machine's session logs; the only network call is the optional price sync.",
+    "detail": "docs/DETAIL.md"
+  }
+}

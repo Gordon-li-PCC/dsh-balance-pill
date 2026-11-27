@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Balance pill">
+  <rect x="3" y="14" width="58" height="36" rx="18" fill="#2f6feb"/>
+  <circle cx="50" cy="32" r="4" fill="#34d399"/>
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 22.5 L30 33 L30 43" stroke-width="4"/>
+    <path d="M40 22.5 L30 33" stroke-width="4"/>
+    <path d="M22 36 H38" stroke-width="3.5"/>
+    <path d="M22 41 H38" stroke-width="3.5"/>
+  </g>
+</svg>
